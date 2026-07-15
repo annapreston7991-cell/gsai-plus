@@ -4,17 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GSAi+ | Global Solutions AI</title>
-    <meta name="description" content="GSAi+ - Your premier international procurement bridge for high-end engineering equipment.">
+    <meta name="description" content="GSAi+ - Your premier international procurement bridge for high-end engineering equipment. Sourcing top-tier components like Bearings, Sensors, Semiconductors, and Motors direct to American industries.">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <nav class="navbar">
-        <div class="logo">GSAi<span>+</span></div>
+        <a href="index.html" style="text-decoration: none;"><div class="logo">GSAi<span>+</span></div></a>
         <ul class="nav-links">
-            <li><a href="#products">Equipment</a></li>
-            <li><a href="#about">Bridge Process</a></li>
-            <li><a href="#ai-nodes">AI Network</a></li>
+            <li><a href="index.html" style="color: var(--primary);">Home</a></li>
+            <li><a href="products.html">Equipment</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
         <div class="nav-actions">
             <button class="ghost-btn" onclick="openAuthModal()">Login / Register</button>
@@ -48,13 +49,13 @@
             <h1>Global Solutions, <br>Delivered Locally.</h1>
             <p>Sourcing precision engineering equipment from international manufacturers directly to your US-based business. Empowered by Autonomous AI Agents.</p>
             <div class="hero-buttons">
-                <a href="#products" class="btn primary">Explore Equipment</a>
-                <a href="#ai-nodes" class="btn secondary">View AI Network</a>
+                <a href="products.html" class="btn primary">Explore Equipment</a>
+                <a href="about.html" class="btn secondary">Learn About Our Bridge</a>
             </div>
         </div>
     </header>
 
-    <section id="products" class="products-section">
+    <section class="products-section">
         <h2>Engineering Equipment Catalog</h2>
         <p class="section-desc">We bridge the gap for the following premium components directly from our international partners.</p>
         
@@ -62,48 +63,69 @@
             <div class="card">
                 <h3>Bearings & Machined Parts</h3>
                 <p>High-precision bearings, rod ends, and precision mechanical assemblies.</p>
-                <button class="buy-btn" onclick="openAuthModal()">Request Quote / Buy</button>
+                <button class="buy-btn" onclick="window.location.href='products.html'">View Specifications</button>
             </div>
             <div class="card">
                 <h3>Rotary & Fan Motors</h3>
                 <p>Brushless DC motors, stepper motors, and high-efficiency fan cooling systems.</p>
-                <button class="buy-btn" onclick="openAuthModal()">Request Quote / Buy</button>
+                <button class="buy-btn" onclick="window.location.href='products.html'">View Specifications</button>
             </div>
             <div class="card">
                 <h3>Semiconductors & Sensors</h3>
                 <p>Analog ICs, lithium-ion battery protection ICs (BMS), and precision sensors.</p>
-                <button class="buy-btn" onclick="openAuthModal()">Request Quote / Buy</button>
+                <button class="buy-btn" onclick="window.location.href='products.html'">View Specifications</button>
             </div>
             <div class="card">
                 <h3>High-Frequency & Power</h3>
                 <p>Power inductors, transformers, RF components, and robust power supply units.</p>
-                <button class="buy-btn" onclick="openAuthModal()">Request Quote / Buy</button>
+                <button class="buy-btn" onclick="window.location.href='products.html'">View Specifications</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="dropship-process">
+        <h2>How GSAi+ Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-num">1</div>
+                <h4>Purchase via Stripe</h4>
+                <p>You buy directly from GSAi+ using our secure US Stripe gateway.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <h4>Automated Fulfillment</h4>
+                <p>The Nexus AI node instantly brokers the transaction with the international manufacturer.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <h4>Direct Delivery</h4>
+                <p>The equipment is shipped directly from the source factory to your US facility.</p>
             </div>
         </div>
     </section>
 
     <!-- AI Agent Nodes Section -->
-    <section id="ai-nodes" class="ai-nodes-section">
+    <section class="ai-nodes-section">
         <h2>Autonomous Network Topology</h2>
         <p class="section-desc">GSAi+ is actively monitored and operated by three specialized AI Subagents to ensure perfect operations.</p>
         
         <div class="grid">
             <div class="card agent-card">
                 <div class="agent-icon security-icon">🛡️</div>
-                <h3>Aegis Node (Security & Maintenance)</h3>
-                <p>Monitors network traffic, authenticates B2B transactions, and ensures 100% uptime and data privacy compliance.</p>
+                <h3>Aegis Node (Security)</h3>
+                <p>Monitors network traffic, authenticates B2B transactions, and ensures compliance.</p>
                 <span class="status online">Online</span>
             </div>
             <div class="card agent-card">
                 <div class="agent-icon partner-icon">🤝</div>
-                <h3>Nexus Node (Partner Relations)</h3>
-                <p>Maintains API connections with MinebeaMitsumi and other sources. Automates purchase orders and handles revenue splits.</p>
+                <h3>Nexus Node (Partnerships)</h3>
+                <p>Maintains API connections with manufacturers. Automates POs and handles revenue splits.</p>
                 <span class="status online">Online</span>
             </div>
             <div class="card agent-card">
                 <div class="agent-icon customer-icon">💬</div>
-                <h3>Nova Node (Customer Relations)</h3>
-                <p>Provides 24/7 technical support, product matching, and handles guest checkout inquiries dynamically.</p>
+                <h3>Nova Node (Support)</h3>
+                <p>Provides 24/7 technical support, product matching, and handles inquiries dynamically.</p>
                 <span class="status online">Online</span>
             </div>
         </div>
@@ -113,6 +135,10 @@
         <div class="footer-content">
             <h2>GSAi+</h2>
             <p>&copy; 2026 GlobalSolutionsAi. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="terms.html">Terms of Service</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
         </div>
     </footer>
 
@@ -124,7 +150,7 @@
         </div>
         <div class="chat-body" id="chatBody">
             <div class="chat-msg ai-msg">
-                <strong>Nova (AI):</strong> Hello! I am the GSAi+ Customer Relations AI. How can I assist you with your procurement today? You can checkout as a guest or create an account.
+                <strong>Nova (AI):</strong> Hello! I am the GSAi+ Customer Relations AI. How can I assist you with your procurement today?
             </div>
         </div>
         <div class="chat-input-area">
@@ -136,14 +162,8 @@
     <script>
         // Modal Logic
         const modal = document.getElementById('authModal');
-        
-        function openAuthModal() {
-            modal.style.display = 'flex';
-        }
-        
-        function closeAuthModal() {
-            modal.style.display = 'none';
-        }
+        function openAuthModal() { modal.style.display = 'flex'; }
+        function closeAuthModal() { modal.style.display = 'none'; }
 
         // Chat Widget Logic
         const chatWidget = document.getElementById('chatWidget');
@@ -168,7 +188,7 @@
             input.value = '';
             
             setTimeout(() => {
-                chatBody.innerHTML += `<div class="chat-msg ai-msg"><strong>Nova (AI):</strong> I'm analyzing your request. We can easily arrange a guest checkout for that order!</div>`;
+                chatBody.innerHTML += `<div class="chat-msg ai-msg"><strong>Nova (AI):</strong> I'm analyzing your request. Please check our Equipment catalog for detailed specifications!</div>`;
                 chatBody.scrollTop = chatBody.scrollHeight;
             }, 1000);
             

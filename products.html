@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | GSAi+</title>
+    <meta name="description" content="Browse our catalog of premium engineering equipment, including precision bearings, rotary components, and semiconductors.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            padding: 150px 20px 50px;
+            background: linear-gradient(135deg, #f0fdf4 0%, #eff6ff 100%);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" style="text-decoration: none;"><div class="logo">GSAi<span>+</span></div></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html" style="color: var(--primary);">Equipment</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="ghost-btn" onclick="openAuthModal()">Login / Register</button>
+            <button class="cta-btn" onclick="openAuthModal()">Checkout</button>
+        </div>
+    </nav>
+
+    <!-- Auth Modal (Reused) -->
+    <div id="authModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeAuthModal()">&times;</span>
+            <h2>Welcome to GSAi+</h2>
+            <p>Access your procurement dashboard or checkout.</p>
+            <div class="auth-tabs">
+                <button class="auth-tab active">Login</button>
+                <button class="auth-tab">Register</button>
+                <button class="auth-tab">Guest Checkout</button>
+            </div>
+            <form class="auth-form" onsubmit="event.preventDefault(); alert('Redirecting to Stripe Gateway...');">
+                <input type="email" placeholder="Corporate Email" required>
+                <input type="password" placeholder="Password (Optional for Guest)" id="pwdField">
+                <button type="submit" class="cta-btn w-100">Continue</button>
+            </form>
+        </div>
+    </div>
+
+    <header class="page-header">
+        <h1>Precision Equipment Catalog</h1>
+        <p class="section-desc">Sourced globally, delivered locally. Explore our premier inventory of Tier-1 engineering components.</p>
+    </header>
+
+    <section class="products-section">
+        <div class="grid">
+            <div class="card">
+                <h3>Bearings & Machined Parts</h3>
+                <p>Our flagship ultra-high precision bearings, rod ends, and spherical bearings. Essential for aerospace, automotive, and heavy industry applications where failure is not an option.</p>
+                <button class="buy-btn" onclick="openAuthModal()">View Specifications / Buy</button>
+            </div>
+            <div class="card">
+                <h3>Rotary & Fan Motors</h3>
+                <p>Advanced brushless DC motors, stepper motors, and precision fan assemblies designed for extreme thermal management and exact positioning.</p>
+                <button class="buy-btn" onclick="openAuthModal()">View Specifications / Buy</button>
+            </div>
+            <div class="card">
+                <h3>Semiconductors & ICs</h3>
+                <p>High-reliability analog ICs and lithium-ion battery protection systems (BMS). Optimized for mobile devices, medical equipment, and automotive computing.</p>
+                <button class="buy-btn" onclick="openAuthModal()">View Specifications / Buy</button>
+            </div>
+            <div class="card">
+                <h3>Sensors & Measurement</h3>
+                <p>High-accuracy strain gauges, force sensors, and load cells. Designed to capture micro-level changes in tension, pressure, and structural integrity.</p>
+                <button class="buy-btn" onclick="openAuthModal()">View Specifications / Buy</button>
+            </div>
+            <div class="card">
+                <h3>High-Frequency Components</h3>
+                <p>Automotive antennas, RF components, and robust connectivity modules built to withstand the demands of the modern IoT and smart city ecosystems.</p>
+                <button class="buy-btn" onclick="openAuthModal()">View Specifications / Buy</button>
+            </div>
+            <div class="card">
+                <h3>Power Supplies</h3>
+                <p>Industrial-grade power inductors, transformers, and AC/DC adapters. Delivering clean, uninterrupted power to mission-critical infrastructure.</p>
+                <button class="buy-btn" onclick="openAuthModal()">View Specifications / Buy</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2>GSAi+</h2>
+            <p>&copy; 2026 GlobalSolutionsAi. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="terms.html">Terms of Service</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const modal = document.getElementById('authModal');
+        function openAuthModal() { modal.style.display = 'flex'; }
+        function closeAuthModal() { modal.style.display = 'none'; }
+    </script>
+</body>
+</html>

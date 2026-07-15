@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | GSAi+</title>
+    <meta name="description" content="Get in touch with GSAi+ for bulk procurement inquiries, custom engineering quotes, or technical support.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            padding: 150px 20px 50px;
+            background: linear-gradient(135deg, #f0fdf4 0%, #eff6ff 100%);
+            text-align: center;
+        }
+        .contact-container {
+            padding: 4rem 5%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .contact-form {
+            background: #fff;
+            padding: 3rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--heading-color);
+            font-weight: 600;
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-family: inherit;
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" style="text-decoration: none;"><div class="logo">GSAi<span>+</span></div></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Equipment</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html" style="color: var(--primary);">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="products.html" class="cta-btn" style="text-decoration: none;">View Catalog</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Let's Build Together</h1>
+        <p class="section-desc">Have a specialized engineering request or bulk order inquiry? Reach out to our US-based team and AI network.</p>
+    </header>
+
+    <section class="contact-container">
+        <div class="contact-form">
+            <h2 style="font-size: 1.8rem; text-align: center;">Corporate Inquiries</h2>
+            <p style="text-align: center; color: #64748b; margin-bottom: 2rem;">Please provide your business details and a brief description of your procurement needs.</p>
+            
+            <form onsubmit="event.preventDefault(); alert('Message sent successfully! Our Nova Node AI will follow up shortly.');">
+                <div class="form-group">
+                    <label>Company Name</label>
+                    <input type="text" placeholder="e.g. Apex Dynamics Inc." required>
+                </div>
+                <div class="form-group">
+                    <label>Contact Name</label>
+                    <input type="text" placeholder="Jane Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Corporate Email</label>
+                    <input type="email" placeholder="jane@apexdynamics.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="We are looking to source 50,000 brushless DC motors for a Q4 assembly..." required></textarea>
+                </div>
+                <button type="submit" class="cta-btn" style="width: 100%;">Send Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2>GSAi+</h2>
+            <p>&copy; 2026 GlobalSolutionsAi. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="terms.html">Terms of Service</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
