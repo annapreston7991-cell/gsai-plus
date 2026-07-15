@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAi+ | Global Solutions AI</title>
+    <meta name="description" content="GSAi+ - Your premier international procurement bridge for high-end engineering equipment.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">GSAi<span>+</span></div>
+        <ul class="nav-links">
+            <li><a href="#products">Equipment</a></li>
+            <li><a href="#about">Bridge Process</a></li>
+            <li><a href="#ai-nodes">AI Network</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="ghost-btn" onclick="openAuthModal()">Login / Register</button>
+            <button class="cta-btn" onclick="openAuthModal()">Checkout</button>
+        </div>
+    </nav>
+
+    <!-- Auth Modal -->
+    <div id="authModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeAuthModal()">&times;</span>
+            <h2>Welcome to GSAi+</h2>
+            <p>Access your procurement dashboard or checkout.</p>
+            
+            <div class="auth-tabs">
+                <button class="auth-tab active">Login</button>
+                <button class="auth-tab">Register</button>
+                <button class="auth-tab">Guest Checkout</button>
+            </div>
+            
+            <form class="auth-form" onsubmit="event.preventDefault(); alert('Redirecting to Stripe Gateway...');">
+                <input type="email" placeholder="Corporate Email" required>
+                <input type="password" placeholder="Password (Optional for Guest)" id="pwdField">
+                <button type="submit" class="cta-btn w-100">Continue</button>
+            </form>
+        </div>
+    </div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Global Solutions, <br>Delivered Locally.</h1>
+            <p>Sourcing precision engineering equipment from international manufacturers directly to your US-based business. Empowered by Autonomous AI Agents.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn primary">Explore Equipment</a>
+                <a href="#ai-nodes" class="btn secondary">View AI Network</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="products" class="products-section">
+        <h2>Engineering Equipment Catalog</h2>
+        <p class="section-desc">We bridge the gap for the following premium components directly from our international partners.</p>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Bearings & Machined Parts</h3>
+                <p>High-precision bearings, rod ends, and precision mechanical assemblies.</p>
+                <button class="buy-btn" onclick="openAuthModal()">Request Quote / Buy</button>
+            </div>
+            <div class="card">
+                <h3>Rotary & Fan Motors</h3>
+                <p>Brushless DC motors, stepper motors, and high-efficiency fan cooling systems.</p>
+                <button class="buy-btn" onclick="openAuthModal()">Request Quote / Buy</button>
+            </div>
+            <div class="card">
+                <h3>Semiconductors & Sensors</h3>
+                <p>Analog ICs, lithium-ion battery protection ICs (BMS), and precision sensors.</p>
+                <button class="buy-btn" onclick="openAuthModal()">Request Quote / Buy</button>
+            </div>
+            <div class="card">
+                <h3>High-Frequency & Power</h3>
+                <p>Power inductors, transformers, RF components, and robust power supply units.</p>
+                <button class="buy-btn" onclick="openAuthModal()">Request Quote / Buy</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Agent Nodes Section -->
+    <section id="ai-nodes" class="ai-nodes-section">
+        <h2>Autonomous Network Topology</h2>
+        <p class="section-desc">GSAi+ is actively monitored and operated by three specialized AI Subagents to ensure perfect operations.</p>
+        
+        <div class="grid">
+            <div class="card agent-card">
+                <div class="agent-icon security-icon">🛡️</div>
+                <h3>Aegis Node (Security & Maintenance)</h3>
+                <p>Monitors network traffic, authenticates B2B transactions, and ensures 100% uptime and data privacy compliance.</p>
+                <span class="status online">Online</span>
+            </div>
+            <div class="card agent-card">
+                <div class="agent-icon partner-icon">🤝</div>
+                <h3>Nexus Node (Partner Relations)</h3>
+                <p>Maintains API connections with MinebeaMitsumi and other sources. Automates purchase orders and handles revenue splits.</p>
+                <span class="status online">Online</span>
+            </div>
+            <div class="card agent-card">
+                <div class="agent-icon customer-icon">💬</div>
+                <h3>Nova Node (Customer Relations)</h3>
+                <p>Provides 24/7 technical support, product matching, and handles guest checkout inquiries dynamically.</p>
+                <span class="status online">Online</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2>GSAi+</h2>
+            <p>&copy; 2026 GlobalSolutionsAi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Customer Relations AI Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header" onclick="toggleChat()">
+            <span>Customer Relations AI</span>
+            <span class="chat-toggle">▲</span>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="chat-msg ai-msg">
+                <strong>Nova (AI):</strong> Hello! I am the GSAi+ Customer Relations AI. How can I assist you with your procurement today? You can checkout as a guest or create an account.
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" placeholder="Ask about our products..." id="chatInput" onkeypress="handleChat(event)">
+            <button onclick="sendChat()">Send</button>
+        </div>
+    </div>
+
+    <script>
+        // Modal Logic
+        const modal = document.getElementById('authModal');
+        
+        function openAuthModal() {
+            modal.style.display = 'flex';
+        }
+        
+        function closeAuthModal() {
+            modal.style.display = 'none';
+        }
+
+        // Chat Widget Logic
+        const chatWidget = document.getElementById('chatWidget');
+        let chatOpen = false;
+
+        function toggleChat() {
+            chatOpen = !chatOpen;
+            chatWidget.classList.toggle('open');
+            document.querySelector('.chat-toggle').innerText = chatOpen ? '▼' : '▲';
+        }
+
+        function handleChat(e) {
+            if(e.key === 'Enter') sendChat();
+        }
+
+        function sendChat() {
+            const input = document.getElementById('chatInput');
+            if(input.value.trim() === '') return;
+            
+            const chatBody = document.getElementById('chatBody');
+            chatBody.innerHTML += `<div class="chat-msg user-msg"><strong>You:</strong> ${input.value}</div>`;
+            input.value = '';
+            
+            setTimeout(() => {
+                chatBody.innerHTML += `<div class="chat-msg ai-msg"><strong>Nova (AI):</strong> I'm analyzing your request. We can easily arrange a guest checkout for that order!</div>`;
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }, 1000);
+            
+            if(!chatOpen) toggleChat();
+        }
+    </script>
+</body>
+</html>
